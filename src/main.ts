@@ -1,5 +1,6 @@
 import { provideZoneChangeDetection } from '@angular/core';
 import { platformBrowser } from '@angular/platform-browser';
+import { inject } from '@vercel/analytics';
 import { injectSpeedInsights } from '@vercel/speed-insights';
 
 import { AppModule } from './app/app.module';
@@ -10,4 +11,5 @@ platformBrowser()
   })
   .catch(err => console.error(err));
 
+inject();
 injectSpeedInsights();
